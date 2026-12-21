@@ -18,10 +18,10 @@ NASM x86-64 program (`src/register_analyzer.asm`) built and debugged in SASM to 
 * `CS`, `DS`, `SS`, `ES` -> segment selectors (flat memory model in x86-64; managed by OS, not modified manually).
 
 ### Screenshots
-* `![RAX Before/After](docs/screenshots/1.png)`
-* `[Special Registers](docs/screenshots/2.png)`
-* `(docs/screenshots/3.png)`
-* `(docs/screenshots/4.png)`
+* ![RAX Before/After](docs/screenshots/1.png)
+* ![Special Registers](docs/screenshots/2.png)
+* !(docs/screenshots/3.png)
+* !(docs/screenshots/4.png)
 
 
 ---
@@ -44,7 +44,7 @@ Formula: `Effective Address = Base + (Index * Scale) + Displacement` (`Scale = 8
     * `numbers[4]` -> `[rbx + rcx*8 + 8]` (`rcx = 3`) -> `50`
 
 ### Screenshots
-* `![Memory Access](docs/screenshots/memory_access.png)`
+* ![Memory Access](docs/screenshots/memory_access.png)
 
 ---
 
@@ -62,9 +62,9 @@ Formula: `Effective Address = Base + (Index * Scale) + Displacement` (`Scale = 8
 | `127 + 1` (8-bit) | `0x80` | `0` | `0` | `1` | `1` | Signed max `+127` wraps to `-128` (`0x80`) -> `OF=1, SF=1`; no bit-7 carry -> `CF=0` |
 
 ### Screenshots
-* `![RFLAGS](docs/screenshots/5.png)`
-* `(docs/screenshots/6.png)`
-* `(docs/screenshots/7.png)`
+* ![RFLAGS](docs/screenshots/5.png)
+* !(docs/screenshots/6.png)
+* !(docs/screenshots/7.png)
 
 ---
 
@@ -78,7 +78,7 @@ Formula: `Effective Address = Base + (Index * Scale) + Displacement` (`Scale = 8
 | `NOT` | `0x3C` (`0011 1100`) | — | `0xC3` (`1100 0011`) | Inverts all bits; `RFLAGS` unchanged by x86 design |
 
 ### Screenshots
-* `![Bitwise](docs/screenshots/bitwise.png)`
+* ![Bitwise](docs/screenshots/bitwise.png)
 
 ---
 

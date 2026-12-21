@@ -20,8 +20,8 @@ NASM x86-64 program (`src/register_analyzer.asm`) built and debugged in SASM to 
 ### Screenshots
 * ![RAX Before/After](docs/screenshots/1.png)
 * ![Special Registers](docs/screenshots/2.png)
-* !(docs/screenshots/3.png)
-* !(docs/screenshots/4.png)
+* ![3](docs/screenshots/3.png)
+* ![4](docs/screenshots/4.png)
 
 
 ---
@@ -63,8 +63,8 @@ Formula: `Effective Address = Base + (Index * Scale) + Displacement` (`Scale = 8
 
 ### Screenshots
 * ![RFLAGS](docs/screenshots/5.png)
-* !(docs/screenshots/6.png)
-* !(docs/screenshots/7.png)
+* ![6](docs/screenshots/6.png)
+* ![7](docs/screenshots/7.png)
 
 ---
 

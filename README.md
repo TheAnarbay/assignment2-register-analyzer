@@ -18,7 +18,7 @@ NASM x86-64 program (`src/register_analyzer.asm`) built and debugged in SASM to 
 * `CS`, `DS`, `SS`, `ES` -> segment selectors (flat memory model in x86-64; managed by OS, not modified manually).
 
 ### Screenshots
-* `[RAX Before/After](docs/screenshots/1.png)`
+* `![RAX Before/After](docs/screenshots/1.png)`
 * `[Special Registers](docs/screenshots/2.png)`
 * `(docs/screenshots/3.png)`
 * `(docs/screenshots/4.png)`
